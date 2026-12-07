@@ -5,20 +5,20 @@
 class Oe < Formula
   desc "The Opportunity Encoder command line"
   homepage "https://opportunityencoder.eu"
-  version "0.1.720"
+  version "0.1.733"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/eidra-umain/homebrew-oe/releases/download/cli-v0.1.720/oe_darwin_amd64.tar.gz"
-      sha256 "6f76456f08a40d44633763dbed438b21006c87a86f93069d9496248ea71df9cf"
+      url "https://github.com/eidra-umain/homebrew-oe/releases/download/cli-v0.1.733/oe_darwin_amd64.tar.gz"
+      sha256 "37070af431c1ad65e9130a930a2cb0792e8907bc03cf7924b294666b850f14b8"
 
       define_method(:install) do
         bin.install "oe"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/eidra-umain/homebrew-oe/releases/download/cli-v0.1.720/oe_darwin_arm64.tar.gz"
-      sha256 "fba462384fe121bd1f0843655c594586eb231f6adfe29edb8e09e545dd5558d0"
+      url "https://github.com/eidra-umain/homebrew-oe/releases/download/cli-v0.1.733/oe_darwin_arm64.tar.gz"
+      sha256 "d245d029e3ddd647f42c4ac582efd93fccfa6ea159110b3ce9ebb1929f3bb086"
 
       define_method(:install) do
         bin.install "oe"
@@ -28,15 +28,15 @@ class Oe < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eidra-umain/homebrew-oe/releases/download/cli-v0.1.720/oe_linux_amd64.tar.gz"
-      sha256 "72e1da6d8c2826807af2eddc6af6996cfd049ba5baa9b258a0d2b1a294642232"
+      url "https://github.com/eidra-umain/homebrew-oe/releases/download/cli-v0.1.733/oe_linux_amd64.tar.gz"
+      sha256 "5bf8537553525effd97147043840a461242d6df0e06e81e59906f36fbfd8d993"
       define_method(:install) do
         bin.install "oe"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eidra-umain/homebrew-oe/releases/download/cli-v0.1.720/oe_linux_arm64.tar.gz"
-      sha256 "ee2d0a967f07efb39bc80d37603651949378936183f310bda5038cce9cd16641"
+      url "https://github.com/eidra-umain/homebrew-oe/releases/download/cli-v0.1.733/oe_linux_arm64.tar.gz"
+      sha256 "1efa853d1bc2cabc2a982106075bfec7b5201054724b58f5f725ae054653dc43"
       define_method(:install) do
         bin.install "oe"
       end
